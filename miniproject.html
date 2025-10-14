@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="video-container">
+        <video autoplay muted loop id="background-video">
+            <source src="design.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div id="weather-container">
+        <h2>Weather App</h2>
+        <input type="text" id="city" placeholder="Enter city">
+        <button id="search-button" onclick="getWeather()">Search</button>
+        
+        <img id="weather-icon" alt="Weather Icon" style="display:none;">
+    
+        <div id="temp-div"></div>
+        
+        <div id="weather-info"></div>
+        
+        <div id="additional-info" style="display:none;">
+            <div class="info-row">
+                <p><img src="humidity.png" alt="Humidity Icon" class="weather-icon"> <span id="humidity"></span></p>
+                <p><img src="wind.png" alt="Wind Speed Icon" class="weather-icon"> <span id="wind-speed"></span></p>
+            </div>
+        </div>
+
+        <div id="hourly-forecast"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
